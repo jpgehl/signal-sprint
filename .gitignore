@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+# Local settings and private configuration
+.env
+.env.*
+.idea/*
+!.idea/.gitignore
+!.idea/misc.xml
+!.idea/modules.xml
+!.idea/signal-sprint.iml
+!.idea/vcs.xml
